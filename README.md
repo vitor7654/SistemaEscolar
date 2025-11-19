@@ -1,4 +1,4 @@
-// ativiade 1
+
 import java.util.Scanner;
 
 public class SistemaEscolar {
